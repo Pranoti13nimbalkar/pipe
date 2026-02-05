@@ -1,0 +1,13 @@
+.navbar-nav .nav-item .nav-link{
+    color: black;
+    text-transform: capitalize;
+}
+.navbar-nav .nav-item .nav-link:hover,  
+.navbar-nav .nav-item .nav-link:focus,
+.navbar-nav .nav-item .nav-link:active{
+    background-color: rgb(27, 28, 28);
+    color: aqua;
+    border-radius: 30px;
+    margin-right: 12px;
+    font-weight: 700;
+}

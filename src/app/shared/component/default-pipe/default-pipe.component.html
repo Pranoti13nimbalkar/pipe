@@ -1,0 +1,33 @@
+
+ <h2 class="text-dark bg-warning">Using Pre-Define pipe</h2>
+<div class="row">
+   
+
+    <div class="col-md-4">
+          <h6 class="text-danger">Uppercase</h6>
+<p>{{user.department | uppercase}}</p>
+<h6 class="text-danger">Lowercase</h6>
+<p>{{user.department | lowercase}}</p>
+<h6 class="text-danger">TitleCase</h6>
+<p>{{user.department | titlecase}}</p>
+<h6 class="text-danger"> Full Date</h6>
+<p>{{user.joinDate | date :'fullDate'}}</p>
+<h6 class="text-danger"> short Date</h6>
+<p>{{user.joinDate | date :'shortDate'}}</p>
+    </div>
+    <div class="col-md-4">
+ 
+<h6 class="text-danger">  Date</h6>
+<p>{{user.joinDate | date }}</p>
+<h6 class="text-danger"> date with aurgument </h6>
+<p>{{user.joinDate | date:"MM/dd/yy"}}</p>
+<h6 class="text-danger">Currency without Augument</h6>
+<p>{{user.salary | currency}}</p>
+<h6 class="text-danger">Currency with Augument</h6>
+<p>{{user.salary | currency: 'INR'}}</p>
+<h6 class="text-danger">Currency with Augument</h6>
+<p>{{user.salary | currency: 'EUR'}}</p>
+
+</div>
+
+</div>

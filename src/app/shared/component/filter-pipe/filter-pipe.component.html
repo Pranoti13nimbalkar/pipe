@@ -1,0 +1,45 @@
+<div class="container">
+  <div class="row">
+    <div class="col-md-6 col-offset-md-6">
+       <div class="form-group d-flex justify-content-between align-items-center">
+        <input type="text"  id="search" class="form-control mr-2" placeholder="Search" [(ngModel)]="searchedValue">
+        <select name="" id="search" class="form-control" [(ngModel)]="selectedOption" >
+            <option    [value]="option" *ngFor="let option of optionArr">{{option}}</option>
+        </select>
+       </div>
+    </div>
+    <div class="col-md-8 col-offest-md-2">
+         
+<div class="table-responsive">
+<table class="table table-bordered " *ngIf="newPlayesArr.length > 0 ; else noPlayers">
+    <thead>
+        <tr>
+            <th>Sr No.</th>
+            <th>Name</th>
+            <th>Team</th>
+            <th>Role</th>
+            <th>Age</th>
+            <th>Matches</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let player of newPlayesArr | filter: searchedValue ; let i =index">
+            <td>{{i+1}}</td>
+            <td>{{player.name}}</td>
+            <td>{{player.team}}</td>
+            <td>{{player.role}}</td>
+            <td>{{player.age}}</td>
+            <td>{{player.matches}}</td>
+        </tr>
+    </tbody>
+</table>
+<ng-template #noPlayers>
+    <p class="alert alert-warning">No searched Value Availables</p>
+</ng-template>
+</div>
+
+    </div>
+</div>
+
+
+</div>
